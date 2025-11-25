@@ -1,0 +1,34 @@
+{
+  "name": "halloween-monster",
+  "version": "1.0.0",
+  "description": "Halloween Monster - Team-based monster battling game tracker",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "deploy": "pnpm build && gh-pages -d dist/client"
+  },
+  "keywords": [
+    "game",
+    "halloween",
+    "multiplayer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "@vitest/ui": "^1.0.4",
+    "gh-pages": "^6.1.0",
+    "vite": "^5.0.8",
+    "vitest": "^1.0.4"
+  }
+}
+
